@@ -1,0 +1,266 @@
+------------------ABOUT DATASET------------------
+
+First strings:
+          mark       Box Drive_unit  Seats  Doors Country   Engine  Volume Color  Mileage      Price   Year Car_type             Generation    Model Drive    Boost_type Cylinder_location    Front_brakes  Engine_volume  Width Front_Suspension_type  Diameter_cylinder_and_stroke_piston  Maximum_power  Length Car_class  Wheelbase  Cylinders  Height   Fuel  Torque  Valves_per_cylinder  Volume_fuel_tank  Rear_track_width  Front_track_width  Curb_weight_kg  Clearance     Engine_Location  Maximum_speed Wheel_size  Transmissions  Speed_to_100  Full_weight  Compression_ratio  Consumption                        Engine_Power  Restyling  Release_start_series  End_Serial  Trunk_volume_max  Trunk_volume_min  Expense_city  Expense_track  Consumption_average
+Mercedes-Benz  automatic       full    5.0    5.0  German   diesel     2.9 black      0.0 12902800.0 2020.0      SUV III (W463) 2018 – now  G-Class   full turbocharging           in-line disc ventilated         2925.0 1931.0   independent, spring                                  0.0          249.0  4817.0         J     2890.0        6.0  1969.0 diesel     0.0                  4.0              75.0            1638.0             1638.0          2453.0      241.0 front, longitudinal          199.0 265/60/R18            9.0           7.4       3150.0               15.5          9.8 distributed injection (multi-point)        0.0                2018.0      2020.0             667.0            1941.0          11.5            9.2                  9.8
+Mercedes-Benz  automatic       full    5.0    5.0  German   diesel     2.9 green      0.0 15709500.0 2020.0      SUV III (W463) 2018 – now  G-Class   full turbocharging           in-line disc ventilated         2925.0 1931.0   independent, spring                                 82.0          330.0  4817.0         J     2890.0        6.0  1969.0 diesel   700.0                  4.0              75.0            1638.0             1638.0          2472.0      241.0 front, longitudinal          210.0 195/65/R15            9.0           6.4       3150.0               15.5          9.6 distributed injection (multi-point)        0.0                2018.0      2020.0             667.0            1941.0          10.8            8.9                  9.6
+Mercedes-Benz  automatic       full    5.0    5.0  German gasoline     4.0 black  15500.0 13890000.0 2019.0      SUV III (W463) 2018 – now  G-Class   full turbocharging            V-type disc ventilated         3982.0 1931.0   independent, spring                                 83.0          422.0  4817.0         J     2890.0        8.0  1969.0  AI-95   610.0                  4.0              75.0            1638.0             1638.0          2429.0      241.0 front, longitudinal          210.0 265/60/R18            9.0           5.9       3150.0               10.5         12.1           direct injection (direct)        0.0                2018.0      2020.0             667.0            1941.0          14.1           10.8                 12.1
+
+Last strings:
+     mark       Box Drive_unit  Seats  Doors Country   Engine  Volume Color  Mileage    Price   Year Car_type       Generation    Model Drive Boost_type Cylinder_location    Front_brakes  Engine_volume  Width Front_Suspension_type  Diameter_cylinder_and_stroke_piston  Maximum_power  Length Car_class  Wheelbase  Cylinders  Height  Fuel  Torque  Valves_per_cylinder  Volume_fuel_tank  Rear_track_width  Front_track_width  Curb_weight_kg  Clearance     Engine_Location  Maximum_speed Wheel_size  Transmissions  Speed_to_100  Full_weight  Compression_ratio  Consumption                        Engine_Power  Restyling  Release_start_series  End_Serial  Trunk_volume_max  Trunk_volume_min  Expense_city  Expense_track  Consumption_average
+Chrysler  automatic      front    5.0    4.0     USA gasoline     2.4 black 222000.0 654000.0 2007.0    Sedan III 2006 – 2010  Sebring  front         no           in-line disc ventilated         2360.0 1843.0   independent, spring                                 88.0          172.0  4850.0         D     2765.0        4.0  1497.0 AI-95   220.0                  4.0              64.0            1570.0             1570.0          1510.0      140.0   front, transverse          200.0 215/55/R18            4.0          11.3       2040.0               10.5          8.9 distributed injection (multi-point)        0.0                2006.0      2010.0             441.0               0.0          12.3            6.9                  8.9
+Chrysler  automatic      front    5.0    4.0     USA gasoline     2.7 black 165000.0 500000.0 2008.0    Sedan III 2006 – 2010  Sebring  front         no            V-type disc ventilated         2736.0 1843.0   independent, spring                                 86.0          189.0  4850.0         D     2765.0        6.0  1497.0 AI-92   260.0                  4.0              64.0            1570.0             1570.0          1552.0      140.0 front, longitudinal          207.0 215/60/R17            4.0           9.2       2040.0                9.9         10.7 distributed injection (multi-point)        0.0                2006.0      2010.0             441.0               0.0          12.4            8.7                 10.7
+Chrysler  automatic      front    5.0    4.0     USA gasoline     2.7 black 250000.0 400000.0 2007.0    Sedan III 2006 – 2010  Sebring  front         no            V-type disc ventilated         2736.0 1843.0   independent, spring                                 86.0          189.0  4850.0         D     2765.0        6.0  1497.0 AI-92   260.0                  4.0              64.0            1570.0             1570.0          1552.0      140.0 front, longitudinal          207.0 215/60/R17            4.0           9.2       2040.0                9.9         10.7 distributed injection (multi-point)        0.0                2006.0      2010.0             441.0               0.0          12.4            8.7                 10.7
+
+<class 'pandas.DataFrame'>
+RangeIndex: 18202 entries, 0 to 18201
+Data columns (total 54 columns):
+ #   Column                               Non-Null Count  Dtype  
+---  ------                               --------------  -----  
+ 0   mark                                 18202 non-null  str    
+ 1   Box                                  18202 non-null  str    
+ 2   Drive_unit                           18202 non-null  str    
+ 3   Seats                                18202 non-null  float64
+ 4   Doors                                18202 non-null  float64
+ 5   Country                              18202 non-null  str    
+ 6   Engine                               18202 non-null  str    
+ 7   Volume                               18202 non-null  float64
+ 8   Color                                18202 non-null  str    
+ 9   Mileage                              18202 non-null  float64
+ 10  Price                                18202 non-null  float64
+ 11  Year                                 18202 non-null  float64
+ 12  Car_type                             18202 non-null  str    
+ 13  Generation                           18202 non-null  str    
+ 14  Model                                18202 non-null  str    
+ 15  Drive                                18202 non-null  str    
+ 16  Boost_type                           18202 non-null  str    
+ 17  Cylinder_location                    18202 non-null  str    
+ 18  Front_brakes                         18202 non-null  str    
+ 19  Engine_volume                        18202 non-null  float64
+ 20  Width                                18202 non-null  float64
+ 21  Front_Suspension_type                18202 non-null  str    
+ 22  Diameter_cylinder_and_stroke_piston  18202 non-null  float64
+ 23  Maximum_power                        18202 non-null  float64
+ 24  Length                               18202 non-null  float64
+ 25  Car_class                            18202 non-null  str    
+ 26  Wheelbase                            18202 non-null  float64
+ 27  Cylinders                            18202 non-null  float64
+ 28  Height                               18202 non-null  float64
+ 29  Fuel                                 18202 non-null  str    
+ 30  Torque                               18202 non-null  float64
+ 31  Valves_per_cylinder                  18202 non-null  float64
+ 32  Volume_fuel_tank                     18202 non-null  float64
+ 33  Rear_track_width                     18202 non-null  float64
+ 34  Front_track_width                    18202 non-null  float64
+ 35  Curb_weight_kg                       18202 non-null  float64
+ 36  Clearance                            18202 non-null  float64
+ 37  Engine_Location                      18202 non-null  str    
+ 38  Maximum_speed                        18202 non-null  float64
+ 39  Wheel_size                           18202 non-null  str    
+ 40  Transmissions                        18202 non-null  float64
+ 41  Speed_to_100                         18202 non-null  float64
+ 42  Full_weight                          18202 non-null  float64
+ 43  Compression_ratio                    18202 non-null  float64
+ 44  Consumption                          18202 non-null  float64
+ 45  Engine_Power                         18202 non-null  str    
+ 46  Restyling                            18202 non-null  float64
+ 47  Release_start_series                 18202 non-null  float64
+ 48  End_Serial                           18202 non-null  float64
+ 49  Trunk_volume_max                     18202 non-null  float64
+ 50  Trunk_volume_min                     18202 non-null  float64
+ 51  Expense_city                         18202 non-null  float64
+ 52  Expense_track                        18202 non-null  float64
+ 53  Consumption_average                  18202 non-null  float64
+dtypes: float64(35), str(19)
+memory usage: 7.5 MB
+
+
+Missed values:
+mark                                   0.0
+Box                                    0.0
+Drive_unit                             0.0
+Seats                                  0.0
+Doors                                  0.0
+Country                                0.0
+Engine                                 0.0
+Volume                                 0.0
+Color                                  0.0
+Mileage                                0.0
+Price                                  0.0
+Year                                   0.0
+Car_type                               0.0
+Generation                             0.0
+Model                                  0.0
+Drive                                  0.0
+Boost_type                             0.0
+Cylinder_location                      0.0
+Front_brakes                           0.0
+Engine_volume                          0.0
+Width                                  0.0
+Front_Suspension_type                  0.0
+Diameter_cylinder_and_stroke_piston    0.0
+Maximum_power                          0.0
+Length                                 0.0
+Car_class                              0.0
+Wheelbase                              0.0
+Cylinders                              0.0
+Height                                 0.0
+Fuel                                   0.0
+Torque                                 0.0
+Valves_per_cylinder                    0.0
+Volume_fuel_tank                       0.0
+Rear_track_width                       0.0
+Front_track_width                      0.0
+Curb_weight_kg                         0.0
+Clearance                              0.0
+Engine_Location                        0.0
+Maximum_speed                          0.0
+Wheel_size                             0.0
+Transmissions                          0.0
+Speed_to_100                           0.0
+Full_weight                            0.0
+Compression_ratio                      0.0
+Consumption                            0.0
+Engine_Power                           0.0
+Restyling                              0.0
+Release_start_series                   0.0
+End_Serial                             0.0
+Trunk_volume_max                       0.0
+Trunk_volume_min                       0.0
+Expense_city                           0.0
+Expense_track                          0.0
+Consumption_average                    0.0
+dtype: float64
+
+Duplicates found: 0. It`s 0.0%
+
+================== Price Analysis ==================
+Mean value: 1433595.589825294
+Min value: 20000.0
+Max value: 130000000.0
+Standard deviation: 2517489.9214897696
+Median: 700000.0
+=====================================================
+
+================= Outliers analysis =================
+------------------------Seats------------------------
+Percentile 1 = 5.0
+Percentile 3 = 5.0
+IQR (width of the central box) = 0.0
+Lower limit = 5.0
+Upper limit = 5.0
+OUTLIERS:
+132      6.0
+133      6.0
+134      6.0
+135      6.0
+136      6.0
+        ... 
+18186    4.0
+18187    4.0
+18188    4.0
+18189    4.0
+18190    4.0
+Name: Seats, Length: 3275, dtype: float64
+
+------------------------Doors------------------------
+Percentile 1 = 4.0
+Percentile 3 = 5.0
+IQR (width of the central box) = 1.0
+Lower limit = 2.5
+Upper limit = 6.5
+OUTLIERS:
+402      2.0
+403      2.0
+404      2.0
+405      2.0
+406      2.0
+        ... 
+18180    2.0
+18181    2.0
+18182    2.0
+18189    2.0
+18190    2.0
+Name: Doors, Length: 888, dtype: float64
+
+------------------------Volume------------------------
+Percentile 1 = 1.6
+Percentile 3 = 2.7
+IQR (width of the central box) = 1.1
+Lower limit = -0.050000000000000044
+Upper limit = 4.3500000000000005
+OUTLIERS:
+658      4.4
+801      5.0
+804      4.4
+809      5.0
+810      5.0
+        ... 
+18174    4.6
+18175    4.6
+18176    4.6
+18177    4.6
+18178    4.6
+Name: Volume, Length: 1370, dtype: float64
+
+------------------------Mileage------------------------
+Percentile 1 = 57017.75
+Percentile 3 = 189382.5
+IQR (width of the central box) = 132364.75
+Lower limit = -141529.375
+Upper limit = 387929.625
+OUTLIERS:
+2010     718000.0
+2390     516255.0
+2398     444000.0
+2400     500000.0
+2403     420000.0
+           ...   
+18084    400000.0
+18128    400000.0
+18144    480000.0
+18172    450000.0
+18181    392000.0
+Name: Mileage, Length: 350, dtype: float64
+
+------------------------Price------------------------
+Percentile 1 = 380000.0
+Percentile 3 = 1500000.0
+IQR (width of the central box) = 1120000.0
+Lower limit = -1300000.0
+Upper limit = 3180000.0
+OUTLIERS:
+0        12902800.0
+1        15709500.0
+2        13890000.0
+3        13116000.0
+4        11450000.0
+            ...    
+17942     6300000.0
+17943     8245179.0
+17999    10000000.0
+18000    13000000.0
+18080     4500000.0
+Name: Price, Length: 1742, dtype: float64
+
+------------------------Year------------------------
+Percentile 1 = 2006.0
+Percentile 3 = 2016.0
+IQR (width of the central box) = 10.0
+Lower limit = 1991.0
+Upper limit = 2031.0
+OUTLIERS:
+4588     1989.0
+4591     1989.0
+4597     1987.0
+4599     1985.0
+4601     1987.0
+          ...  
+18172    1989.0
+18179    1990.0
+18182    1990.0
+18189    1973.0
+18190    1972.0
+Name: Year, Length: 566, dtype: float64
+
+------------------------Engine_volume------------------------
